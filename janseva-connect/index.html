@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JanSeva Connect — Social Work, Workforce Directory &amp; Trade Tool Guide</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    html { scroll-behavior: smooth; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    body { overflow-x: hidden; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-stone-50 text-stone-900 antialiased">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <!-- Brand -->
+        <a href="#top" class="flex items-center gap-2.5 shrink-0">
+          <div class="w-9 h-9 rounded-xl bg-teal-700 text-white flex items-center justify-center shadow-sm">
+            <i data-lucide="handshake" class="w-5 h-5"></i>
+          </div>
+          <div class="leading-tight">
+            <span class="font-bold text-base sm:text-lg text-stone-900 block">JanSeva Connect</span>
+            <span class="text-[11px] text-stone-500 hidden sm:block">Social Work &amp; Skilled Workforce Hub</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-stone-600">
+          <a href="#directory" class="px-3 py-2 rounded-lg hover:bg-stone-100 hover:text-stone-900 transition">Workers Directory</a>
+          <a href="#tools-guide" class="px-3 py-2 rounded-lg hover:bg-stone-100 hover:text-stone-900 transition">Tool &amp; Product Guide</a>
+          <a href="#requirements" class="px-3 py-2 rounded-lg hover:bg-stone-100 hover:text-stone-900 transition">Active Needs</a>
+          <a href="#contact" class="px-3 py-2 rounded-lg hover:bg-stone-100 hover:text-stone-900 transition">Contact &amp; WhatsApp</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2">
+          <button id="openAddModalBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+            <i data-lucide="plus-circle" class="w-4 h-4"></i>
+            <span>Add Entry</span>
+          </button>
+          <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg border border-stone-200 text-stone-700 hover:bg-stone-100">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav Drawer -->
+      <div id="mobileNav" class="hidden md:hidden pb-3 pt-1 border-t border-stone-100 space-y-1 text-sm font-medium">
+        <a href="#directory" class="mobile-nav-link block px-3 py-2 rounded-lg text-stone-700 hover:bg-stone-100">Workers Directory</a>
+        <a href="#tools-guide" class="mobile-nav-link block px-3 py-2 rounded-lg text-stone-700 hover:bg-stone-100">Tool &amp; Product Guide</a>
+        <a href="#requirements" class="mobile-nav-link block px-3 py-2 rounded-lg text-stone-700 hover:bg-stone-100">Active Needs (Site / PG / Home)</a>
+        <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg text-stone-700 hover:bg-stone-100">Contact &amp; WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="bg-gradient-to-br from-teal-900 via-teal-800 to-stone-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-amber-300 text-xs font-semibold tracking-wide uppercase">
+            <i data-lucide="heart-handshake" class="w-3.5 h-3.5"></i>
+            <span>All-in-One Social Work &amp; Service Platform</span>
+          </div>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+            Find Trusted Labour, Cooks, Carpenters, Teachers &amp; Trade Tools
+          </h1>
+          <p class="text-teal-100 text-base sm:text-lg leading-relaxed">
+            Whether you manage a construction site needing labour, run a PG or restaurant needing food makers, need a teacher, or are a carpenter looking for the right products to use — everything is organized in one place with direct phone and WhatsApp support.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="#directory" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-stone-950 font-bold text-sm shadow-md transition">
+              <i data-lucide="users" class="w-4 h-4"></i>
+              Browse Available People
+            </a>
+            <a href="#tools-guide" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-sm border border-white/20 transition">
+              <i data-lucide="wrench" class="w-4 h-4"></i>
+              Carpenter &amp; Trade Products
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-md transition">
+              <i data-lucide="phone-call" class="w-4 h-4"></i>
+              Call / WhatsApp Us
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/15 bg-stone-900">
+            <img
+              src="./assets/hero.png"
+              alt="Skilled community workers including carpenter, construction worker, cook, and teacher"
+              class="w-full h-auto max-h-[360px] object-cover"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Summary Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mt-8 pt-6 border-t border-white/15">
+        <div class="bg-white/10 rounded-xl p-3.5 sm:p-4">
+          <div class="text-xs text-teal-200 font-medium">Listed Workers</div>
+          <div id="statWorkers" class="text-2xl font-extrabold text-white mt-0.5">0</div>
+        </div>
+        <div class="bg-white/10 rounded-xl p-3.5 sm:p-4">
+          <div class="text-xs text-teal-200 font-medium">Available Now</div>
+          <div id="statAvailable" class="text-2xl font-extrabold text-emerald-300 mt-0.5">0</div>
+        </div>
+        <div class="bg-white/10 rounded-xl p-3.5 sm:p-4">
+          <div class="text-xs text-teal-200 font-medium">Product &amp; Tool Guides</div>
+          <div id="statProducts" class="text-2xl font-extrabold text-amber-300 mt-0.5">0</div>
+        </div>
+        <div class="bg-white/10 rounded-xl p-3.5 sm:p-4">
+          <div class="text-xs text-teal-200 font-medium">Open Requirements</div>
+          <div id="statNeeds" class="text-2xl font-extrabold text-white mt-0.5">0</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct Helplines Quick Strip -->
+  <section class="bg-amber-50 border-b border-amber-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <div class="flex items-center gap-2 text-sm font-semibold text-amber-950">
+          <i data-lucide="headphones" class="w-4 h-4 text-amber-700 shrink-0"></i>
+          <span>Need workers urgently? Contact our Social Work Helplines:</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="tel:+918051005179" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-amber-300 text-xs sm:text-sm font-semibold text-stone-800 hover:bg-amber-100 transition">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-teal-700"></i>
+            8051005179
+          </a>
+          <a href="tel:+919259304338" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-amber-300 text-xs sm:text-sm font-semibold text-stone-800 hover:bg-amber-100 transition">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-teal-700"></i>
+            +91 92593 04338
+          </a>
+          <a href="tel:+919548885901" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-amber-300 text-xs sm:text-sm font-semibold text-stone-800 hover:bg-amber-100 transition">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-teal-700"></i>
+            +91 95488 85901
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-14">
+
+    <!-- SECTION 1: WORKERS & SERVICES DIRECTORY -->
+    <section id="directory" class="scroll-mt-20 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-stone-900">Workforce &amp; Service Directory</h2>
+          <p class="text-stone-600 text-sm sm:text-base mt-1">
+            Browse verified &amp; manually entered workers — construction labour, carpenters, PG/restaurant food makers, teachers, and more.
+          </p>
+        </div>
+        <button id="addWorkerQuickBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold shadow-sm transition self-start sm:self-auto cursor-pointer">
+          <i data-lucide="user-plus" class="w-4 h-4"></i>
+          Add Person Manually
+        </button>
+      </div>
+
+      <!-- Search & Filters -->
+      <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+          <div class="md:col-span-7 relative">
+            <i data-lucide="search" class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input
+              id="workerSearch"
+              type="text"
+              placeholder="Search by name, skill, phone, area (e.g. cook, carpenter, Agra, maths)..."
+              class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-teal-600"
+            />
+          </div>
+          <div class="md:col-span-3">
+            <select id="availabilityFilter" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal-600">
+              <option value="all">All Availability</option>
+              <option value="Available">Available Now</option>
+              <option value="Busy">Currently Busy</option>
+            </select>
+          </div>
+          <div class="md:col-span-2">
+            <button id="clearWorkerFiltersBtn" type="button" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm font-medium text-stone-700 hover:bg-stone-100 transition cursor-pointer">
+              Reset Filters
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Pills -->
+        <div id="workerCategoryPills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Worker Cards Grid -->
+      <div id="workersGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Populated dynamically -->
+      </div>
+      <div id="workersEmpty" class="hidden bg-white rounded-2xl border border-dashed border-stone-300 p-10 text-center">
+        <i data-lucide="users" class="w-10 h-10 text-stone-400 mx-auto mb-2"></i>
+        <p class="font-semibold text-stone-700">No matching workers found</p>
+        <p class="text-sm text-stone-500 mt-1">Try another search or click "Add Person Manually" to enter a new worker.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 2: TRADE PRODUCT & TOOL GUIDE (CARPENTER, MASON, COOK, ETC.) -->
+    <section id="tools-guide" class="scroll-mt-20 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Knowledge &amp; Materials Hub</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-stone-900 mt-0.5">Carpenter &amp; Trade Product Guide</h2>
+          <p class="text-stone-600 text-sm sm:text-base mt-1">
+            Don't know which product or tool to use? Check recommended materials, tools, and usage tips — or add your own items.
+          </p>
+        </div>
+        <button id="addProductQuickBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-sm font-semibold shadow-sm transition self-start sm:self-auto cursor-pointer">
+          <i data-lucide="package-plus" class="w-4 h-4"></i>
+          Add Product / Tool
+        </button>
+      </div>
+
+      <!-- Product Search & Trade Filter -->
+      <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between bg-white rounded-2xl border border-stone-200 p-4 shadow-sm">
+        <div id="productTradePills" class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+          <!-- Populated dynamically -->
+        </div>
+        <div class="relative sm:w-72 shrink-0">
+          <i data-lucide="search" class="w-4 h-4 text-stone-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+          <input
+            id="productSearch"
+            type="text"
+            placeholder="Search glue, plywood, burner..."
+            class="w-full pl-9 pr-3 py-2 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500"
+          />
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div id="productsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Populated dynamically -->
+      </div>
+      <div id="productsEmpty" class="hidden bg-white rounded-2xl border border-dashed border-stone-300 p-10 text-center">
+        <i data-lucide="wrench" class="w-10 h-10 text-stone-400 mx-auto mb-2"></i>
+        <p class="font-semibold text-stone-700">No products match your filter</p>
+        <p class="text-sm text-stone-500 mt-1">Click "Add Product / Tool" to add a new material or tool guide.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ACTIVE REQUIREMENTS (CONSTRUCTION SITE, PG/RESTAURANT, HOME) -->
+    <section id="requirements" class="scroll-mt-20 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Site, PG &amp; Community Needs</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-stone-900 mt-0.5">Active Work &amp; Staff Requirements</h2>
+          <p class="text-stone-600 text-sm sm:text-base mt-1">
+            Post and track urgent requirements for construction sites, PG/restaurant kitchens, carpentry jobs, or home tuition.
+          </p>
+        </div>
+        <button id="addNeedQuickBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-sm font-semibold shadow-sm transition self-start sm:self-auto cursor-pointer">
+          <i data-lucide="clipboard-plus" class="w-4 h-4"></i>
+          Post New Requirement
+        </button>
+      </div>
+
+      <div id="needsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- SECTION 4: CONTACT US & WHATSAPP HELPLINES -->
+    <section id="contact" class="scroll-mt-20">
+      <div class="bg-white rounded-3xl border border-stone-200 shadow-sm overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <!-- Left: 3 Official Numbers -->
+          <div class="lg:col-span-7 p-6 sm:p-8 lg:p-10 space-y-6">
+            <div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-50 text-teal-800 text-xs font-bold uppercase tracking-wider">
+                <i data-lucide="phone-call" class="w-3.5 h-3.5"></i> Direct Support
+              </span>
+              <h2 class="text-2xl sm:text-3xl font-bold text-stone-900 mt-2">Contact Us by Phone or WhatsApp</h2>
+              <p class="text-stone-600 text-sm sm:text-base mt-1">
+                Need labour for a site, cooks for your PG/restaurant, a carpenter, or a teacher? Call or message any of our 3 helpline numbers directly.
+              </p>
+            </div>
+
+            <div class="space-y-3.5">
+              <!-- Number 1 -->
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-2xl bg-stone-50 border border-stone-200">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-teal-700 text-white font-bold flex items-center justify-center shrink-0">1</div>
+                  <div>
+                    <div class="text-xs font-semibold text-stone-500 uppercase">Primary Helpline</div>
+                    <div class="text-lg font-bold text-stone-900">8051005179</div>
+                  </div>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <a href="tel:+918051005179" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold transition">
+                    <i data-lucide="phone" class="w-3.5 h-3.5"></i> Call
+                  </a>
+                  <a href="https://wa.me/918051005179?text=Hello%2C%20I%20saw%20your%20JanSeva%20Connect%20website%20and%20need%20help." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp
+                  </a>
+                  <button type="button" data-copy="8051005179" class="copy-phone-btn inline-flex items-center gap-1 px-3 py-2 rounded-xl border border-stone-300 bg-white hover:bg-stone-100 text-stone-700 text-xs font-semibold transition cursor-pointer">
+                    <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy
+                  </button>
+                </div>
+              </div>
+
+              <!-- Number 2 -->
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-2xl bg-stone-50 border border-stone-200">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-amber-600 text-white font-bold flex items-center justify-center shrink-0">2</div>
+                  <div>
+                    <div class="text-xs font-semibold text-stone-500 uppercase">Workforce Desk</div>
+                    <div class="text-lg font-bold text-stone-900">+91 92593 04338</div>
+                  </div>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <a href="tel:+919259304338" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold transition">
+                    <i data-lucide="phone" class="w-3.5 h-3.5"></i> Call
+                  </a>
+                  <a href="https://wa.me/919259304338?text=Hello%2C%20I%20saw%20your%20JanSeva%20Connect%20website%20and%20need%20help." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp
+                  </a>
+                  <button type="button" data-copy="+91 92593 04338" class="copy-phone-btn inline-flex items-center gap-1 px-3 py-2 rounded-xl border border-stone-300 bg-white hover:bg-stone-100 text-stone-700 text-xs font-semibold transition cursor-pointer">
+                    <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy
+                  </button>
+                </div>
+              </div>
+
+              <!-- Number 3 -->
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-2xl bg-stone-50 border border-stone-200">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-stone-800 text-white font-bold flex items-center justify-center shrink-0">3</div>
+                  <div>
+                    <div class="text-xs font-semibold text-stone-500 uppercase">Support &amp; Coordination</div>
+                    <div class="text-lg font-bold text-stone-900">+91 95488 85901</div>
+                  </div>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <a href="tel:+919548885901" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold transition">
+                    <i data-lucide="phone" class="w-3.5 h-3.5"></i> Call
+                  </a>
+                  <a href="https://wa.me/919548885901?text=Hello%2C%20I%20saw%20your%20JanSeva%20Connect%20website%20and%20need%20help." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp
+                  </a>
+                  <button type="button" data-copy="+91 95488 85901" class="copy-phone-btn inline-flex items-center gap-1 px-3 py-2 rounded-xl border border-stone-300 bg-white hover:bg-stone-100 text-stone-700 text-xs font-semibold transition cursor-pointer">
+                    <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Quick WhatsApp Inquiry Builder -->
+          <div class="lg:col-span-5 bg-teal-900 text-white p-6 sm:p-8 lg:p-10 flex flex-col justify-between">
+            <div class="space-y-4">
+              <h3 class="text-xl font-bold">Quick WhatsApp Message</h3>
+              <p class="text-teal-100 text-sm">
+                Fill your need below and send it directly to our WhatsApp helpline in one click.
+              </p>
+
+              <form id="whatsappInquiryForm" class="space-y-3.5">
+                <div>
+                  <label class="block text-xs font-semibold text-teal-200 mb-1">Your Name / Organization</label>
+                  <input id="inqName" type="text" required placeholder="e.g. Rajesh (PG Manager / Site)" class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-teal-200/60 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-teal-200 mb-1">Service Needed</label>
+                  <select id="inqCategory" class="w-full px-3.5 py-2.5 rounded-xl bg-teal-950 border border-white/20 text-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-400">
+                    <option value="Construction Labour">Construction Labour</option>
+                    <option value="Carpenter / Woodwork">Carpenter / Woodwork</option>
+                    <option value="Food Maker / PG Cook">Food Maker / PG or Restaurant Cook</option>
+                    <option value="Teacher / Tutor">Teacher / Home Tutor</option>
+                    <option value="Electrician / Plumber">Electrician / Plumber</option>
+                    <option value="Carpenter / Trade Product Advice">Carpenter / Trade Product Advice</option>
+                    <option value="Other Social Work">Other Social Work / Staff</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-teal-200 mb-1">Send To Helpline</label>
+                  <select id="inqHelpline" class="w-full px-3.5 py-2.5 rounded-xl bg-teal-950 border border-white/20 text-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-400">
+                    <option value="918051005179">Helpline 1: 8051005179</option>
+                    <option value="919259304338">Helpline 2: +91 92593 04338</option>
+                    <option value="919548885901">Helpline 3: +91 95488 85901</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-teal-200 mb-1">Details (Workers count, location, timing)</label>
+                  <textarea id="inqMessage" rows="3" required placeholder="e.g. Need 4 labours for site work near Sikandra, Agra..." class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-teal-200/60 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"></textarea>
+                </div>
+                <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-stone-950 font-bold text-sm shadow-md transition cursor-pointer">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  Send on WhatsApp
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Data Backup / Restore Bar -->
+    <section class="bg-stone-100 rounded-2xl border border-stone-200 p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div>
+        <h3 class="text-sm font-bold text-stone-800">Manage Your Saved Entries</h3>
+        <p class="text-xs text-stone-600">All workers, products, and requirements you add are saved automatically in your browser. You can also export or import a backup file.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="exportDataBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-white border border-stone-300 text-xs font-semibold text-stone-700 hover:bg-stone-50 cursor-pointer">
+          <i data-lucide="download" class="w-3.5 h-3.5"></i> Export JSON
+        </button>
+        <label class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-white border border-stone-300 text-xs font-semibold text-stone-700 hover:bg-stone-50 cursor-pointer">
+          <i data-lucide="upload" class="w-3.5 h-3.5"></i> Import JSON
+          <input id="importDataInput" type="file" accept=".json" class="hidden" />
+        </label>
+        <button id="resetSampleBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-white border border-rose-200 text-xs font-semibold text-rose-700 hover:bg-rose-50 cursor-pointer">
+          <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Reset Defaults
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-stone-900 text-stone-400 py-8 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div class="flex items-center gap-2 text-stone-200 font-semibold">
+        <i data-lucide="handshake" class="w-4 h-4 text-amber-400"></i>
+        <span>JanSeva Connect — Community Workforce &amp; Social Work Hub</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="tel:+918051005179" class="hover:text-white">8051005179</a>
+        <span>•</span>
+        <a href="tel:+919259304338" class="hover:text-white">+91 92593 04338</a>
+        <span>•</span>
+        <a href="tel:+919548885901" class="hover:text-white">+91 95488 85901</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ADD / EDIT ENTRY MODAL -->
+  <div id="entryModal" class="hidden fixed inset-0 z-50 bg-stone-950/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-stone-200">
+      <div class="sticky top-0 bg-white border-b border-stone-200 px-6 py-4 flex items-center justify-between">
+        <h3 id="modalTitle" class="text-lg font-bold text-stone-900">Add New Entry</h3>
+        <button id="closeModalBtn" type="button" class="p-1.5 rounded-lg text-stone-500 hover:bg-stone-100 cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Modal Tabs -->
+      <div id="modalTabs" class="px-6 pt-4 flex gap-2 border-b border-stone-100">
+        <button type="button" data-tab="worker" class="modal-tab-btn px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-t-lg border-b-2 border-teal-700 text-teal-800 bg-teal-50/60 cursor-pointer">
+          Worker / Person
+        </button>
+        <button type="button" data-tab="product" class="modal-tab-btn px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-t-lg border-b-2 border-transparent text-stone-500 hover:text-stone-800 cursor-pointer">
+          Product / Tool Guide
+        </button>
+        <button type="button" data-tab="need" class="modal-tab-btn px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-t-lg border-b-2 border-transparent text-stone-500 hover:text-stone-800 cursor-pointer">
+          Site / PG Requirement
+        </button>
+      </div>
+
+      <div class="p-6">
+        <!-- Form 1: Worker -->
+        <form id="workerForm" class="space-y-4">
+          <input type="hidden" id="editWorkerId" />
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Full Name *</label>
+              <input id="wName" type="text" required placeholder="e.g. Ramesh Kumar" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Category *</label>
+              <select id="wCategory" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm bg-white focus:ring-2 focus:ring-teal-600 focus:outline-none">
+                <option value="Construction Labour">Construction Labour</option>
+                <option value="Carpenter">Carpenter</option>
+                <option value="Food Maker / Cook">Food Maker / Cook (PG &amp; Restaurant)</option>
+                <option value="Teacher / Tutor">Teacher / Tutor</option>
+                <option value="Electrician &amp; Plumber">Electrician &amp; Plumber</option>
+                <option value="Other Services">Other Services</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Phone / WhatsApp Number *</label>
+              <input id="wPhone" type="tel" required placeholder="e.g. +91 98765 43210" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Area / City</label>
+              <input id="wArea" type="text" placeholder="e.g. Kamla Nagar, Agra" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Experience</label>
+              <input id="wExp" type="text" placeholder="e.g. 5 Years" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Rate / Wage</label>
+              <input id="wRate" type="text" placeholder="e.g. ₹600/day" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Status</label>
+              <select id="wStatus" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm bg-white focus:ring-2 focus:ring-teal-600 focus:outline-none">
+                <option value="Available">Available</option>
+                <option value="Busy">Busy</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-stone-700 mb-1">Basic Details &amp; Skills *</label>
+            <textarea id="wDetails" rows="3" required placeholder="e.g. Experienced in brick masonry, plastering, and site helper work." class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none"></textarea>
+          </div>
+
+          <div class="flex justify-end gap-2 pt-2">
+            <button type="button" class="cancel-modal-btn px-4 py-2 rounded-xl border border-stone-300 text-sm font-semibold text-stone-700 hover:bg-stone-100 cursor-pointer">Cancel</button>
+            <button type="submit" class="px-5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold cursor-pointer">Save Person</button>
+          </div>
+        </form>
+
+        <!-- Form 2: Product / Tool Guide -->
+        <form id="productForm" class="hidden space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Product / Tool Name *</label>
+              <input id="pName" type="text" required placeholder="e.g. Waterproof Wood Adhesive" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Trade Category *</label>
+              <select id="pTrade" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm bg-white focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                <option value="Carpenter">Carpenter</option>
+                <option value="Construction">Construction / Mason</option>
+                <option value="Kitchen &amp; Food">Kitchen &amp; Food (PG/Restaurant)</option>
+                <option value="Electrical &amp; Plumbing">Electrical &amp; Plumbing</option>
+                <option value="Teaching">Teaching &amp; Tuition</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-stone-700 mb-1">What It Is Used For *</label>
+            <textarea id="pPurpose" rows="2" required placeholder="e.g. Strong bonding for plywood, sunmica/laminates, and kitchen cabinets." class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none"></textarea>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-stone-700 mb-1">Recommended Specs / Usage Tips</label>
+            <input id="pTip" type="text" placeholder="e.g. Use BWR/Marine grade adhesive near sinks &amp; bathrooms." class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none" />
+          </div>
+          <div class="flex justify-end gap-2 pt-2">
+            <button type="button" class="cancel-modal-btn px-4 py-2 rounded-xl border border-stone-300 text-sm font-semibold text-stone-700 hover:bg-stone-100 cursor-pointer">Cancel</button>
+            <button type="submit" class="px-5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-sm font-semibold cursor-pointer">Save Product Guide</button>
+          </div>
+        </form>
+
+        <!-- Form 3: Requirement / Need -->
+        <form id="needForm" class="hidden space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Requirement Title *</label>
+              <input id="nTitle" type="text" required placeholder="e.g. Need 6 Labours for Building Site" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-stone-800 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Needed By / Workplace *</label>
+              <input id="nOrg" type="text" required placeholder="e.g. Sunrise PG / Construction Site" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-stone-800 focus:outline-none" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Category</label>
+              <select id="nCategory" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm bg-white focus:ring-2 focus:ring-stone-800 focus:outline-none">
+                <option value="Construction Labour">Construction Labour</option>
+                <option value="Carpenter">Carpenter</option>
+                <option value="Food Maker / Cook">Food Maker / Cook</option>
+                <option value="Teacher / Tutor">Teacher / Tutor</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">People Needed</label>
+              <input id="nCount" type="text" placeholder="e.g. 5 Workers" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-stone-800 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Contact Phone *</label>
+              <input id="nPhone" type="tel" required placeholder="e.g. 8051005179" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-stone-800 focus:outline-none" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-stone-700 mb-1">Location &amp; Work Details *</label>
+            <textarea id="nDetails" rows="2" required placeholder="e.g. Day shift 9 AM - 6 PM, daily payment, Tajganj Agra." class="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm focus:ring-2 focus:ring-stone-800 focus:outline-none"></textarea>
+          </div>
+          <div class="flex justify-end gap-2 pt-2">
+            <button type="button" class="cancel-modal-btn px-4 py-2 rounded-xl border border-stone-300 text-sm font-semibold text-stone-700 hover:bg-stone-100 cursor-pointer">Cancel</button>
+            <button type="submit" class="px-5 py-2 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-sm font-semibold cursor-pointer">Post Requirement</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirm Delete Modal (Replaces window.confirm) -->
+  <div id="confirmModal" class="hidden fixed inset-0 z-50 bg-stone-950/60 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-stone-200 space-y-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-rose-100 text-rose-700 flex items-center justify-center shrink-0">
+          <i data-lucide="alert-triangle" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h4 id="confirmTitle" class="font-bold text-stone-900">Confirm Action</h4>
+          <p id="confirmMessage" class="text-sm text-stone-600 mt-0.5">Are you sure you want to remove this entry?</p>
+        </div>
+      </div>
+      <div class="flex justify-end gap-2">
+        <button id="confirmCancelBtn" type="button" class="px-4 py-2 rounded-xl border border-stone-300 text-sm font-semibold text-stone-700 hover:bg-stone-100 cursor-pointer">Cancel</button>
+        <button id="confirmOkBtn" type="button" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-semibold cursor-pointer">Remove</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 bg-stone-900 text-white px-4 py-3 rounded-xl shadow-lg text-sm font-medium flex items-center gap-2">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+    <span id="toastText">Saved!</span>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'janseva_connect_data_v1';
+
+      const DEFAULT_DATA = {
+        workers: [
+          {
+            id: 'w1',
+            name: 'Mahesh Yadav (Sample)',
+            category: 'Construction Labour',
+            phone: '+91 80510 05179',
+            area: 'Sikandra, Agra',
+            exp: '6 Years',
+            rate: '₹550 / day',
+            status: 'Available',
+            details: 'Experienced in site excavation, cement mixing, brick shifting, and mason helper work. Group of 5 labours also available.'
+          },
+          {
+            id: 'w2',
+            name: 'Suresh Vishwakarma (Sample)',
+            category: 'Carpenter',
+            phone: '+91 92593 04338',
+            area: 'Kamla Nagar, Agra',
+            exp: '10 Years',
+            rate: '₹850 / day',
+            status: 'Available',
+            details: 'Modular kitchen, wooden doors, wardrobe fitting, laminate/sunmica work, and furniture repair.'
+          },
+          {
+            id: 'w3',
+            name: 'Kamla Devi & Team (Sample)',
+            category: 'Food Maker / Cook',
+            phone: '+91 95488 85901',
+            area: 'Khandari / Dayalbagh, Agra',
+            exp: '8 Years',
+            rate: '₹12,000 / month',
+            status: 'Available',
+            details: 'North Indian veg/non-veg meals, roti, dal, sabzi, breakfast & tiffin prep for PG hostels and small restaurants.'
+          },
+          {
+            id: 'w4',
+            name: 'Ankit Sharma (Sample)',
+            category: 'Teacher / Tutor',
+            phone: '+91 80510 05179',
+            area: 'Sanjay Place, Agra',
+            exp: '5 Years',
+            rate: '₹4,000 / month',
+            status: 'Available',
+            details: 'Home tuition & coaching for Classes 1 to 10 (Maths, Science, English). Evening batches available.'
+          },
+          {
+            id: 'w5',
+            name: 'Raju Mistri (Sample)',
+            category: 'Construction Labour',
+            phone: '+91 92593 04338',
+            area: 'Tajganj, Agra',
+            exp: '9 Years',
+            rate: '₹750 / day',
+            status: 'Busy',
+            details: 'Head mason (Rajmistri) for wall brickwork, plastering, flooring, and boundary walls.'
+          },
+          {
+            id: 'w6',
+            name: 'Vikram Singh (Sample)',
+            category: 'Electrician & Plumber',
+            phone: '+91 95488 85901',
+            area: 'Shahganj, Agra',
+            exp: '7 Years',
+            rate: '₹400 / visit',
+            status: 'Available',
+            details: 'House wiring, MCB panel, inverter setup, water motor & bathroom pipe fitting.'
+          }
+        ],
+        products: [
+          {
+            id: 'p1',
+            trade: 'Carpenter',
+            name: 'BWR / Marine Grade Plywood (IS:710)',
+            purpose: 'Best wood sheet for kitchen cabinets, bathroom vanities, and moisture-prone furniture.',
+            tip: 'Always check IS:710 stamp for waterproof ply; use MR grade (IS:303) only for dry bedroom wardrobes.'
+          },
+          {
+            id: 'p2',
+            trade: 'Carpenter',
+            name: 'Synthetic Resin Wood Adhesive (White Glue)',
+            purpose: 'Joins plywood, MDF, blockboard, and laminates (Sunmica) strongly.',
+            tip: 'Use waterproof D3/Marine adhesive for kitchen & sink areas; clamp tightly for 6-8 hours.'
+          },
+          {
+            id: 'p3',
+            trade: 'Carpenter',
+            name: 'Jack Plane, Wood Chisels & Circular Saw',
+            purpose: 'Essential tools for smoothing wood edges, cutting mortise joints, and straight board cuts.',
+            tip: 'Keep chisel blades honed with an oilstone and wear safety glasses when using power saws.'
+          },
+          {
+            id: 'p4',
+            trade: 'Carpenter',
+            name: '1mm Decorative Laminate (Sunmica) & Edge Banding',
+            purpose: 'Protective scratch-resistant top layer and clean PVC edge sealing for furniture.',
+            tip: 'Use 1mm thickness for outer shutters and 0.8mm liner laminate inside cabinets.'
+          },
+          {
+            id: 'p5',
+            trade: 'Construction',
+            name: 'OPC / PPC Cement & Spirit Level',
+            purpose: 'PPC cement gives smooth plastering & durability; spirit level ensures straight walls and tiles.',
+            tip: 'Use fresh cement (within 90 days of manufacturing) and cure brickwork with water for 7 days.'
+          },
+          {
+            id: 'p6',
+            trade: 'Kitchen & Food',
+            name: 'High-Pressure Commercial Burner & SS Utensils',
+            purpose: 'Fast bulk cooking for PG hostels, dhabas, and restaurant kitchens.',
+            tip: 'Use 304-grade stainless steel vessels and install a brass gas regulator with safety hose.'
+          }
+        ],
+        needs: [
+          {
+            id: 'n1',
+            title: 'Need 8 Construction Labours for Residential Site',
+            org: 'Site Contractor — Agra',
+            category: 'Construction Labour',
+            count: '8 Labours',
+            phone: '8051005179',
+            details: 'Daily wage ₹550, 9 AM to 6 PM shift. Work includes concrete mixing and brick shifting near Sikandra.'
+          },
+          {
+            id: 'n2',
+            title: 'Need 2 Cooks & 1 Kitchen Helper for Boys PG',
+            org: 'Student PG & Mess',
+            category: 'Food Maker / Cook',
+            count: '3 Staff',
+            phone: '+91 92593 04338',
+            details: 'Morning breakfast + lunch + dinner for 45 students. Accommodation + food provided.'
+          },
+          {
+            id: 'n3',
+            title: 'Need Experienced Carpenter for Wardrobe & Kitchen',
+            org: 'Home Renovation Project',
+            category: 'Carpenter',
+            count: '2 Carpenters',
+            phone: '+91 95488 85901',
+            details: '15-day contract or daily rate. Laminate cutting and modular hinge fitting required.'
+          }
+        ]
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && Array.isArray(parsed.workers) && Array.isArray(parsed.products) && Array.isArray(parsed.needs)) {
+              return parsed;
+            }
+          }
+        } catch (e) {
+          // Ignore storage errors in restricted environments
+        }
+        return JSON.parse(JSON.stringify(DEFAULT_DATA));
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+          // Ignore storage errors
+        }
+      }
+
+      let state = loadState();
+      let selectedWorkerCat = 'All';
+      let selectedProductTrade = 'All';
+      let pendingConfirmAction = null;
+
+      const WORKER_CATEGORIES = [
+        'All',
+        'Construction Labour',
+        'Carpenter',
+        'Food Maker / Cook',
+        'Teacher / Tutor',
+        'Electrician & Plumber',
+        'Other Services'
+      ];
+
+      const PRODUCT_TRADES = [
+        'All',
+        'Carpenter',
+        'Construction',
+        'Kitchen & Food',
+        'Electrical & Plumbing',
+        'Teaching'
+      ];
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function cleanDigitsForWhatsApp(phone) {
+        const digits = String(phone || '').replace(/\D/g, '');
+        if (digits.length === 10) return '91' + digits;
+        return digits;
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        const toastText = document.getElementById('toastText');
+        toastText.textContent = msg;
+        toast.classList.remove('hidden');
+        clearTimeout(showToast._timer);
+        showToast._timer = setTimeout(() => {
+          toast.classList.add('hidden');
+        }, 2600);
+      }
+
+      function copyToClipboard(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            showToast('Copied: ' + text);
+          }).catch(() => fallbackCopy(text));
+        } else {
+          fallbackCopy(text);
+        }
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('Copied: ' + text);
+        } catch (e) {
+          showToast('Number: ' + text);
+        }
+        document.body.removeChild(ta);
+      }
+
+      function updateStats() {
+        document.getElementById('statWorkers').textContent = state.workers.length;
+        document.getElementById('statAvailable').textContent = state.workers.filter(w => w.status === 'Available').length;
+        document.getElementById('statProducts').textContent = state.products.length;
+        document.getElementById('statNeeds').textContent = state.needs.length;
+      }
+
+      function renderWorkerCategoryPills() {
+        const container = document.getElementById('workerCategoryPills');
+        container.innerHTML = WORKER_CATEGORIES.map(cat => {
+          const active = cat === selectedWorkerCat;
+          return `<button type="button" data-cat="${escapeHtml(cat)}" class="worker-cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer ${
+            active
+              ? 'bg-teal-700 text-white shadow-xs'
+              : 'bg-stone-100 text-stone-700 hover:bg-stone-200'
+          }">${escapeHtml(cat)}</button>`;
+        }).join('');
+      }
+
+      function renderWorkers() {
+        const query = document.getElementById('workerSearch').value.trim().toLowerCase();
+        const avail = document.getElementById('availabilityFilter').value;
+        const grid = document.getElementById('workersGrid');
+        const empty = document.getElementById('workersEmpty');
+
+        const filtered = state.workers.filter(w => {
+          const matchesCat = selectedWorkerCat === 'All' || w.category === selectedWorkerCat;
+          const matchesAvail = avail === 'all' || w.status === avail;
+          const haystack = `${w.name} ${w.category} ${w.phone} ${w.area} ${w.details} ${w.rate}`.toLowerCase();
+          const matchesQuery = !query || haystack.includes(query);
+          return matchesCat && matchesAvail && matchesQuery;
+        });
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '';
+          empty.classList.remove('hidden');
+          return;
+        }
+        empty.classList.add('hidden');
+
+        grid.innerHTML = filtered.map(w => {
+          const waNum = cleanDigitsForWhatsApp(w.phone);
+          const isAvail = w.status === 'Available';
+          return `
+            <article class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-4">
+              <div class="space-y-3">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-teal-50 text-teal-800 border border-teal-200">
+                      ${escapeHtml(w.category)}
+                    </span>
+                    <h3 class="text-lg font-bold text-stone-900 mt-1.5">${escapeHtml(w.name)}</h3>
+                  </div>
+                  <span class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold ${
+                    isAvail ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' : 'bg-amber-50 text-amber-700 border border-amber-200'
+                  }">
+                    <span class="w-1.5 h-1.5 rounded-full ${isAvail ? 'bg-emerald-500' : 'bg-amber-500'}"></span>
+                    ${escapeHtml(w.status)}
+                  </span>
+                </div>
+
+                <p class="text-sm text-stone-600 leading-relaxed">${escapeHtml(w.details)}</p>
+
+                <div class="grid grid-cols-2 gap-2 pt-1 text-xs text-stone-600">
+                  <div class="flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-stone-400 shrink-0"></i>
+                    <span class="truncate">${escapeHtml(w.area || 'Local Area')}</span>
+                  </div>
+                  <div class="flex items-center gap-1.5">
+                    <i data-lucide="briefcase" class="w-3.5 h-3.5 text-stone-400 shrink-0"></i>
+                    <span class="truncate">${escapeHtml(w.exp || 'Experienced')}</span>
+                  </div>
+                  <div class="flex items-center gap-1.5">
+                    <i data-lucide="indian-rupee" class="w-3.5 h-3.5 text-stone-400 shrink-0"></i>
+                    <span class="font-semibold text-stone-800 truncate">${escapeHtml(w.rate || 'Negotiable')}</span>
+                  </div>
+                  <div class="flex items-center gap-1.5">
+                    <i data-lucide="phone" class="w-3.5 h-3.5 text-stone-400 shrink-0"></i>
+                    <span class="font-medium text-stone-800 truncate">${escapeHtml(w.phone)}</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-3 border-t border-stone-100 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <a href="tel:${escapeHtml(w.phone.replace(/\s+/g, ''))}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold transition">
+                    <i data-lucide="phone" class="w-3.5 h-3.5"></i> Call
+                  </a>
+                  <a href="https://wa.me/${escapeHtml(waNum)}?text=${encodeURIComponent('Hello ' + w.name + ', I found your contact on JanSeva Connect regarding ' + w.category + ' work.')}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp
+                  </a>
+                </div>
+                <div class="flex items-center gap-1">
+                  <button type="button" data-edit-worker="${escapeHtml(w.id)}" title="Edit" class="p-1.5 rounded-lg text-stone-500 hover:bg-stone-100 hover:text-stone-800 cursor-pointer">
+                    <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                  </button>
+                  <button type="button" data-delete-worker="${escapeHtml(w.id)}" title="Remove" class="p-1.5 rounded-lg text-stone-400 hover:bg-rose-50 hover:text-rose-600 cursor-pointer">
+                    <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function renderProductTradePills() {
+        const container = document.getElementById('productTradePills');
+        container.innerHTML = PRODUCT_TRADES.map(trade => {
+          const active = trade === selectedProductTrade;
+          return `<button type="button" data-trade="${escapeHtml(trade)}" class="product-trade-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer ${
+            active
+              ? 'bg-amber-600 text-white shadow-xs'
+              : 'bg-stone-100 text-stone-700 hover:bg-stone-200'
+          }">${escapeHtml(trade)}</button>`;
+        }).join('');
+      }
+
+      function renderProducts() {
+        const query = document.getElementById('productSearch').value.trim().toLowerCase();
+        const grid = document.getElementById('productsGrid');
+        const empty = document.getElementById('productsEmpty');
+
+        const filtered = state.products.filter(p => {
+          const matchesTrade = selectedProductTrade === 'All' || p.trade === selectedProductTrade;
+          const haystack = `${p.name} ${p.trade} ${p.purpose} ${p.tip}`.toLowerCase();
+          const matchesQuery = !query || haystack.includes(query);
+          return matchesTrade && matchesQuery;
+        });
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '';
+          empty.classList.remove('hidden');
+          return;
+        }
+        empty.classList.add('hidden');
+
+        grid.innerHTML = filtered.map(p => `
+          <article class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm flex flex-col justify-between gap-3">
+            <div class="space-y-2.5">
+              <div class="flex items-start justify-between gap-2">
+                <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-800 border border-amber-200">
+                  ${escapeHtml(p.trade)}
+                </span>
+                <button type="button" data-delete-product="${escapeHtml(p.id)}" title="Remove" class="p-1 rounded-lg text-stone-400 hover:bg-rose-50 hover:text-rose-600 cursor-pointer">
+                  <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+              <h3 class="text-base font-bold text-stone-900">${escapeHtml(p.name)}</h3>
+              <p class="text-sm text-stone-600">${escapeHtml(p.purpose)}</p>
+            </div>
+            ${p.tip ? `
+              <div class="bg-stone-50 border border-stone-200 rounded-xl p-3 text-xs text-stone-700">
+                <span class="font-semibold text-stone-900">Tip:</span> ${escapeHtml(p.tip)}
+              </div>
+            ` : ''}
+          </article>
+        `).join('');
+
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function renderNeeds() {
+        const grid = document.getElementById('needsGrid');
+        if (state.needs.length === 0) {
+          grid.innerHTML = `
+            <div class="md:col-span-2 bg-white rounded-2xl border border-dashed border-stone-300 p-8 text-center">
+              <p class="font-semibold text-stone-700">No active requirements posted yet</p>
+              <p class="text-sm text-stone-500 mt-1">Click "Post New Requirement" to list labour, cook, carpenter, or teacher needs.</p>
+            </div>
+          `;
+          return;
+        }
+
+        grid.innerHTML = state.needs.map(n => {
+          const waNum = cleanDigitsForWhatsApp(n.phone);
+          return `
+            <article class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm flex flex-col justify-between gap-4">
+              <div class="space-y-2">
+                <div class="flex items-start justify-between gap-2">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-stone-100 text-stone-800">${escapeHtml(n.category)}</span>
+                    ${n.count ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-100 text-amber-900">${escapeHtml(n.count)}</span>` : ''}
+                  </div>
+                  <button type="button" data-delete-need="${escapeHtml(n.id)}" title="Remove" class="p-1 rounded-lg text-stone-400 hover:bg-rose-50 hover:text-rose-600 cursor-pointer">
+                    <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                  </button>
+                </div>
+                <h3 class="text-lg font-bold text-stone-900">${escapeHtml(n.title)}</h3>
+                <div class="text-xs font-semibold text-teal-700">${escapeHtml(n.org)}</div>
+                <p class="text-sm text-stone-600">${escapeHtml(n.details)}</p>
+              </div>
+              <div class="pt-3 border-t border-stone-100 flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-stone-700">Contact: ${escapeHtml(n.phone)}</span>
+                <div class="flex items-center gap-2">
+                  <a href="tel:${escapeHtml(n.phone.replace(/\s+/g, ''))}" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-stone-900 hover:bg-stone-800 text-white text-xs font-semibold">
+                    <i data-lucide="phone" class="w-3.5 h-3.5"></i> Call
+                  </a>
+                  <a href="https://wa.me/${escapeHtml(waNum)}?text=${encodeURIComponent('Hello, I am responding to your requirement: ' + n.title)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp
+                  </a>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function renderAll() {
+        updateStats();
+        renderWorkerCategoryPills();
+        renderWorkers();
+        renderProductTradePills();
+        renderProducts();
+        renderNeeds();
+      }
+
+      // Modal Controls
+      const entryModal = document.getElementById('entryModal');
+      const workerForm = document.getElementById('workerForm');
+      const productForm = document.getElementById('productForm');
+      const needForm = document.getElementById('needForm');
+
+      function switchModalTab(tab) {
+        document.querySelectorAll('.modal-tab-btn').forEach(btn => {
+          const active = btn.dataset.tab === tab;
+          btn.classList.toggle('border-teal-700', active);
+          btn.classList.toggle('text-teal-800', active);
+          btn.classList.toggle('bg-teal-50/60', active);
+          btn.classList.toggle('border-transparent', !active);
+          btn.classList.toggle('text-stone-500', !active);
+        });
+        workerForm.classList.toggle('hidden', tab !== 'worker');
+        productForm.classList.toggle('hidden', tab !== 'product');
+        needForm.classList.toggle('hidden', tab !== 'need');
+      }
+
+      function openModal(tab = 'worker', workerToEdit = null) {
+        workerForm.reset();
+        productForm.reset();
+        needForm.reset();
+        document.getElementById('editWorkerId').value = '';
+
+        if (workerToEdit) {
+          document.getElementById('modalTitle').textContent = 'Edit Worker Details';
+          document.getElementById('editWorkerId').value = workerToEdit.id;
+          document.getElementById('wName').value = workerToEdit.name;
+          document.getElementById('wCategory').value = workerToEdit.category;
+          document.getElementById('wPhone').value = workerToEdit.phone;
+          document.getElementById('wArea').value = workerToEdit.area || '';
+          document.getElementById('wExp').value = workerToEdit.exp || '';
+          document.getElementById('wRate').value = workerToEdit.rate || '';
+          document.getElementById('wStatus').value = workerToEdit.status || 'Available';
+          document.getElementById('wDetails').value = workerToEdit.details || '';
+          switchModalTab('worker');
+        } else {
+          document.getElementById('modalTitle').textContent = 'Add New Entry';
+          switchModalTab(tab);
+        }
+
+        entryModal.classList.remove('hidden');
+      }
+
+      function closeModal() {
+        entryModal.classList.add('hidden');
+      }
+
+      function openConfirm(title, message, onConfirm) {
+        document.getElementById('confirmTitle').textContent = title;
+        document.getElementById('confirmMessage').textContent = message;
+        pendingConfirmAction = onConfirm;
+        document.getElementById('confirmModal').classList.remove('hidden');
+      }
+
+      function closeConfirm() {
+        pendingConfirmAction = null;
+        document.getElementById('confirmModal').classList.add('hidden');
+      }
+
+      // Event Listeners
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        document.getElementById('mobileNav').classList.toggle('hidden');
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          document.getElementById('mobileNav').classList.add('hidden');
+        });
+      });
+
+      document.getElementById('openAddModalBtn').addEventListener('click', () => openModal('worker'));
+      document.getElementById('addWorkerQuickBtn').addEventListener('click', () => openModal('worker'));
+      document.getElementById('addProductQuickBtn').addEventListener('click', () => openModal('product'));
+      document.getElementById('addNeedQuickBtn').addEventListener('click', () => openModal('need'));
+
+      document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      document.querySelectorAll('.cancel-modal-btn').forEach(btn => btn.addEventListener('click', closeModal));
+
+      document.querySelectorAll('.modal-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => switchModalTab(btn.dataset.tab));
+      });
+
+      document.getElementById('confirmCancelBtn').addEventListener('click', closeConfirm);
+      document.getElementById('confirmOkBtn').addEventListener('click', () => {
+        if (pendingConfirmAction) pendingConfirmAction();
+        closeConfirm();
+      });
+
+      // Worker Filters
+      document.getElementById('workerSearch').addEventListener('input', renderWorkers);
+      document.getElementById('availabilityFilter').addEventListener('change', renderWorkers);
+      document.getElementById('clearWorkerFiltersBtn').addEventListener('click', () => {
+        selectedWorkerCat = 'All';
+        document.getElementById('workerSearch').value = '';
+        document.getElementById('availabilityFilter').value = 'all';
+        renderWorkerCategoryPills();
+        renderWorkers();
+      });
+
+      document.getElementById('workerCategoryPills').addEventListener('click', e => {
+        const btn = e.target.closest('.worker-cat-pill');
+        if (!btn) return;
+        selectedWorkerCat = btn.dataset.cat;
+        renderWorkerCategoryPills();
+        renderWorkers();
+      });
+
+      // Product Filters
+      document.getElementById('productSearch').addEventListener('input', renderProducts);
+      document.getElementById('productTradePills').addEventListener('click', e => {
+        const btn = e.target.closest('.product-trade-pill');
+        if (!btn) return;
+        selectedProductTrade = btn.dataset.trade;
+        renderProductTradePills();
+        renderProducts();
+      });
+
+      // Grid Actions (Delegated)
+      document.getElementById('workersGrid').addEventListener('click', e => {
+        const editBtn = e.target.closest('[data-edit-worker]');
+        if (editBtn) {
+          const worker = state.workers.find(w => w.id === editBtn.dataset.editWorker);
+          if (worker) openModal('worker', worker);
+          return;
+        }
+        const delBtn = e.target.closest('[data-delete-worker]');
+        if (delBtn) {
+          const id = delBtn.dataset.deleteWorker;
+          openConfirm('Remove Worker?', 'This person will be removed from your directory.', () => {
+            state.workers = state.workers.filter(w => w.id !== id);
+            saveState();
+            renderAll();
+            showToast('Worker removed');
+          });
+        }
+      });
+
+      document.getElementById('productsGrid').addEventListener('click', e => {
+        const delBtn = e.target.closest('[data-delete-product]');
+        if (delBtn) {
+          const id = delBtn.dataset.deleteProduct;
+          openConfirm('Remove Product Guide?', 'This item will be removed from the tool guide.', () => {
+            state.products = state.products.filter(p => p.id !== id);
+            saveState();
+            renderAll();
+            showToast('Product removed');
+          });
+        }
+      });
+
+      document.getElementById('needsGrid').addEventListener('click', e => {
+        const delBtn = e.target.closest('[data-delete-need]');
+        if (delBtn) {
+          const id = delBtn.dataset.deleteNeed;
+          openConfirm('Remove Requirement?', 'This requirement will be removed.', () => {
+            state.needs = state.needs.filter(n => n.id !== id);
+            saveState();
+            renderAll();
+            showToast('Requirement removed');
+          });
+        }
+      });
+
+      // Form Submissions
+      workerForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const editId = document.getElementById('editWorkerId').value;
+        const payload = {
+          id: editId || 'w_' + Date.now(),
+          name: document.getElementById('wName').value.trim(),
+          category: document.getElementById('wCategory').value,
+          phone: document.getElementById('wPhone').value.trim(),
+          area: document.getElementById('wArea').value.trim() || 'Local Area',
+          exp: document.getElementById('wExp').value.trim() || 'Experienced',
+          rate: document.getElementById('wRate').value.trim() || 'Negotiable',
+          status: document.getElementById('wStatus').value,
+          details: document.getElementById('wDetails').value.trim()
+        };
+
+        if (editId) {
+          state.workers = state.workers.map(w => (w.id === editId ? payload : w));
+          showToast('Worker updated!');
+        } else {
+          state.workers.unshift(payload);
+          showToast('New worker added!');
+        }
+        saveState();
+        renderAll();
+        closeModal();
+      });
+
+      productForm.addEventListener('submit', e => {
+        e.preventDefault();
+        state.products.unshift({
+          id: 'p_' + Date.now(),
+          name: document.getElementById('pName').value.trim(),
+          trade: document.getElementById('pTrade').value,
+          purpose: document.getElementById('pPurpose').value.trim(),
+          tip: document.getElementById('pTip').value.trim()
+        });
+        saveState();
+        renderAll();
+        closeModal();
+        showToast('Product guide added!');
+      });
+
+      needForm.addEventListener('submit', e => {
+        e.preventDefault();
+        state.needs.unshift({
+          id: 'n_' + Date.now(),
+          title: document.getElementById('nTitle').value.trim(),
+          org: document.getElementById('nOrg').value.trim(),
+          category: document.getElementById('nCategory').value,
+          count: document.getElementById('nCount').value.trim(),
+          phone: document.getElementById('nPhone').value.trim(),
+          details: document.getElementById('nDetails').value.trim()
+        });
+        saveState();
+        renderAll();
+        closeModal();
+        showToast('Requirement posted!');
+      });
+
+      // Copy Phone Buttons
+      document.querySelectorAll('.copy-phone-btn').forEach(btn => {
+        btn.addEventListener('click', () => copyToClipboard(btn.dataset.copy));
+      });
+
+      // Quick WhatsApp Inquiry Form
+      document.getElementById('whatsappInquiryForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const name = document.getElementById('inqName').value.trim();
+        const cat = document.getElementById('inqCategory').value;
+        const helpline = document.getElementById('inqHelpline').value;
+        const msg = document.getElementById('inqMessage').value.trim();
+        const text = `Hello JanSeva Connect,%0A*Name:* ${encodeURIComponent(name)}%0A*Service Needed:* ${encodeURIComponent(cat)}%0A*Details:* ${encodeURIComponent(msg)}`;
+        window.open(`https://wa.me/${helpline}?text=${text}`, '_blank', 'noopener,noreferrer');
+        showToast('Opening WhatsApp...');
+      });
+
+      // Export / Import / Reset Data
+      document.getElementById('exportDataBtn').addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'janseva_connect_backup.json';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast('Backup exported!');
+      });
+
+      document.getElementById('importDataInput').addEventListener('change', e => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(reader.result);
+            if (Array.isArray(parsed.workers) && Array.isArray(parsed.products) && Array.isArray(parsed.needs)) {
+              state = parsed;
+              saveState();
+              renderAll();
+              showToast('Backup imported successfully!');
+            } else {
+              showToast('Invalid backup file format.');
+            }
+          } catch (err) {
+            showToast('Could not read JSON file.');
+          }
+        };
+        reader.readAsText(file);
+        e.target.value = '';
+      });
+
+      document.getElementById('resetSampleBtn').addEventListener('click', () => {
+        openConfirm('Reset to Sample Data?', 'This will restore the default sample entries and clear custom changes.', () => {
+          state = JSON.parse(JSON.stringify(DEFAULT_DATA));
+          saveState();
+          renderAll();
+          showToast('Reset to default entries.');
+        });
+      });
+
+      // Initial render
+      renderAll();
+      if (window.lucide) lucide.createIcons();
+    })();
+  </script>
+</body>
+</html>
